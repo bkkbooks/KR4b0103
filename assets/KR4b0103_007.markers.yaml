@@ -3,7 +3,6 @@ seq: 7
 markers:
   front: []
   body:
-  - {type: substitution, offset: 1, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: xml-element, offset: 2, content: '', id: KR4b0103_CHANT_007-bkkxmlele1, name: p, role: open}
   - {type: 'tls:seg', offset: 2, content: '', id: KR4b0103_CHANT_007-1a.1}
   - {type: 'tls:seg', offset: 2, content: '', id: KR4b0103_CHANT_007-1a.2}
@@ -154,15 +153,13 @@ markers:
   - {type: 'tls:seg', offset: 229, content: '', id: KR4b0103_CHANT_007-5a.5}
   - {type: punctuation, offset: 233, content: ，, id: KR4b0103_CHANT_007-bkkpn73}
   - {type: 'tls:seg', offset: 233, content: '', id: KR4b0103_CHANT_007-5a.6}
-  - {type: substitution, offset: 235, original: 迴, replacement: 回, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3886}}
   - {type: punctuation, offset: 239, content: 。, id: KR4b0103_CHANT_007-bkkpn74}
   - {type: 'tls:seg', offset: 239, content: '', id: KR4b0103_CHANT_007-5a.7}
   - {type: punctuation, offset: 239, content: ○, id: KR4b0103_CHANT_007-bkkpn75}
   - {type: punctuation, offset: 239, content: 《, id: KR4b0103_CHANT_007-bkkpn76}
-  - {type: substitution, offset: 241, original: 秘, replacement: 祕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4452}}
   - {type: punctuation, offset: 246, content: ‧, id: KR4b0103_CHANT_007-bkkpn77}
   - {type: punctuation, offset: 252, content: 》, id: KR4b0103_CHANT_007-bkkpn78}
   - {type: punctuation, offset: 252, content: 。, id: KR4b0103_CHANT_007-bkkpn79}
   - {type: xml-element, offset: 252, content: '', id: KR4b0103_CHANT_007-bkkxmlele26, name: p, role: close}
   back: []
-hash: sha256:9e5f4606abced6eff066e699e88a919eee12b17dbaadc89904e84c24abcd3afb
+hash: sha256:c2b8c8c8797b3b42120866b89a3953967737ed0f4c83c5aed2c01836cd86ed0d
